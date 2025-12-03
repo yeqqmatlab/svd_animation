@@ -1,0 +1,5 @@
+{
+  "name": "SVD Visualizer",
+  "description": "An interactive geometric visualization of Singular Value Decomposition (SVD) demonstrating rotation, scaling, and final rotation phases.",
+  "requestFramePermissions": []
+}
